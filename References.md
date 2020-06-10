@@ -1,0 +1,3 @@
+- https://bookdown.org/yihui/rmarkdown/basics.html
+- https://blog.zarathu.com/posts/2019-01-03-rmarkdown/
+- https://pyyaml.org/wiki/PyYAML
